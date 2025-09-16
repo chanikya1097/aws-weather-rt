@@ -1,0 +1,14 @@
+{
+    "Comment": "Weather Producer Workflow",
+    "StartAt": "InvokeProducer",
+    "States": {
+        "InvokeProducer": {
+            "Type": "Task",
+            "Resource": "arn:aws:states:::lambda:invoke",
+            "Parameters": {
+                "FunctionName": "weather-producer"
+            },
+            "End": true
+        }
+    }
+}

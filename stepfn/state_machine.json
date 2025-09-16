@@ -1,0 +1,11 @@
+{
+    "Comment": "Weather real-time pipeline placeholder",
+    "StartAt": "Stub",
+    "States": {
+        "Stub": {
+            "Type": "Pass",
+            "Result": "Step Functions workflow placeholder",
+            "End": true
+        }
+    }
+}

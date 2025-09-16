@@ -1,0 +1,7 @@
+{
+    "S3Targets": [
+        {
+            "Path": "s3://chan-weather-lake-chani-0908/curated/"
+        }
+    ]
+}
